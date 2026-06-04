@@ -1,0 +1,38 @@
+{
+	"schemaVersion": 1,
+	"id": "randomsize",
+	"version": "${version}",
+	"name": "RandomSize",
+	"description": "modmenu.descriptionTranslation.randomsize",
+	"authors": [
+		"EXP0SIT!"
+	],
+	"contact": {
+		"homepage": "",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "MIT",
+	"icon": "assets/randomsize/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"me.randomsize.RandomSize"
+		],
+		"client": [
+			"me.randomsize.client.RandomSizeClient"
+		]
+	},
+	"mixins": [
+		"randomsize.mixins.json",
+		{
+			"config": "randomsize.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.19.3",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}

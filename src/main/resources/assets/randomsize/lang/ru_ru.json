@@ -1,0 +1,6 @@
+{
+  "command.randomsize.myheight": "Ваш рост составляет %s Блок-Метров",
+  "modmenu.summary.randomsize": "Выдает игрокам случайный рост при первом заходе!",
+  "modmenu.descriptionTranslation.randomsize": "Я хочу себе лицо как у Уильяма Дефо!",
+  "config.randomsize.title": "Настройки RandomSize"
+}

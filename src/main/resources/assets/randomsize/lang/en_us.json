@@ -1,0 +1,6 @@
+{
+  "modmenu.summary.randomsize": "Gives players a random height when they first join!",
+  "modmenu.descriptionTranslation.randomsize": "A fun mod that randomizes player scales using built-in attributes.",
+  "config.randomsize.title": "RandomSize Configuration",
+  "command.randomsize.myheight": "Your current scale is: %s Block-Meter"
+}
