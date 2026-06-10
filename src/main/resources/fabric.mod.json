@@ -5,7 +5,7 @@
 	"name": "RandomSize",
 	"description": "modmenu.descriptionTranslation.randomsize",
 	"authors": [
-		"EXP0SIT!"
+		"EXPOSIT!"
 	],
 	"contact": {
 		"homepage": "",
@@ -20,6 +20,9 @@
 		],
 		"client": [
 			"me.randomsize.client.RandomSizeClient"
+		],
+		"modmenu": [
+			"me.randomsize.client.ModMenuIntegration"
 		]
 	},
 	"mixins": [
@@ -34,5 +37,8 @@
 		"minecraft": "~1.21.11",
 		"java": ">=21",
 		"fabric-api": "*"
+	},
+	"suggests": {
+		"modmenu": "*"
 	}
 }
